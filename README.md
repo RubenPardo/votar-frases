@@ -44,7 +44,7 @@ Abre `https://tu-app.vercel.app/?admin`, pulsa **Descargar QR** e imprímelo o p
 Con el admin en el ordenador y dos móviles: iniciar, votar y cambiar el voto, reaccionar, avanzar, retroceder, poner un móvil en modo avión y volver, entrar tarde, finalizar y revisar el ranking. Luego pulsa **Nueva actividad**.
 
 ## E. Cambiar frases
-Edita `src/config/phrases.json` (`id` único; `image` y `alt` pueden ser `null`). Las imágenes van en `public/images/`. Publica con `git add .`, `git commit -m "Frases"`, `git push`. Hazlo entre actividades y usa **Nueva actividad**; no reutilices ids.
+Edita `src/config/phrases.json` (`id` único; `image` y `alt` pueden ser `null`). Las imágenes van en `public/images/`. Opcionalmente, `"audio": "/media/a.mp3"` y `"video": "/media/v.mp4"` (archivos en `public/media/`). Publica con `git add .`, `git commit -m "Frases"`, `git push`. Hazlo entre actividades y usa **Nueva actividad**; no reutilices ids.
 
 ## F. Problemas habituales
 | Síntoma | Solución |

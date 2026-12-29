@@ -9,3 +9,4 @@ input{display:block;width:100%;background:#eee}button{cursor:pointer}button:disa
 button[aria-pressed=true]{border-color:#fff;outline:4px solid #ff4fa3;transform:scale(1.04)}
 .ranking{list-style:none;padding:0}.place{font-size:2rem}.p1{background:#ffe58a;padding-block:36px}.p2{background:#e4e8f0;padding-block:28px}.p3{background:#f5c9a0}
 a{color:#5b35d5}
+.phrase video,.phrase audio{display:block;width:100%;margin:12px 0}.phrase video{max-height:45vh}
