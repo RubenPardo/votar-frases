@@ -1,7 +1,4 @@
-[
- {"id":1,"text":"La creatividad es la inteligencia divirtiéndose.","image":"/images/idea.svg","alt":"Ilustración de una idea"},
- {"id":2,"text":"El éxito es la suma de pequeños esfuerzos.","image":null,"alt":null},
- {"id":3,"text":"Nunca es tarde para aprender algo nuevo.","image":null,"alt":null},
- {"id":4,"text":"Escucha y vota esta frase.","image":null,"alt":null,"audio":"/media/frase9.mp3"},
- {"id":5,"text":"Mira el vídeo y vota.","image":null,"alt":null,"video":"/media/frase10.mp4"}
-]
+{"id":1,"text":"NASTY DE PLASTY.","image":"/images/idea.svg","alt":null},
+{"id":2,"text":"Escucha y vota esta frase.","image":null,"alt":null,"audio":"/media/nominadoAudio1.mp3"},
+{"id":3,"text":"Mira el vÃdeo y vota.","image":null,"alt":null,"video":"/media/nominadoVideo1.mp4"},
+{"id":4,"text":"Mira la imagen y vota.","video":null,"alt":null,"image":"/media/nominadoFoto1.png"}
