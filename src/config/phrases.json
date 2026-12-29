@@ -1,6 +1,6 @@
 [
-  {"id":1,"text":"NASTY DE PLASTY.","image":"/images/idea.svg","alt":null},
+  {"id":1,"text":"NASTY DE PLASTY.","image":"/images/imagental.jpeg","alt":null},
   {"id":2,"text":"Escucha y vota esta frase.","image":null,"alt":null,"audio":"/media/nominadoAudio1.mp3"},
-  {"id":3,"text":"Mira el vÃdeo y vota.","image":null,"alt":null,"video":"/media/nominadoVideo1.mp4"},
-  {"id":4,"text":"Mira la imagen y vota.","video":null,"alt":null,"image":"/media/nominadoFoto1.png"}
+  {"id":3,"text":"Mira el vídeo y vota.","image":null,"alt":null,"video":"/media/nominadoVideo1.mp4"},
+  {"id":4,"text":"Mira la imagen y vota.","video":null,"alt":null,"image":"/images/nominadoFoto1.png"}
 ]
