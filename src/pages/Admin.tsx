@@ -5,6 +5,7 @@ import { ACTIVITY, phrases } from '../config/app'
 import { db } from '../lib/supabase'
 import { useEvent } from '../lib/useEvent'
 import { PhraseCard } from '../components/PhraseCard'
+import { useLive } from '../components/Live'
 import Results from './Results'
 
 export default function Admin() {
@@ -36,6 +37,7 @@ function Panel() {
   const [votes, setVotes] = useState(0)
   const [err, setErr] = useState('')
   const i = ev?.current_phrase_index ?? 0
+  const live = useLive(phrases[i]?.id)
   const url = import.meta.env.VITE_PUBLIC_URL || location.origin
 
   useEffect(() => {
@@ -74,7 +76,7 @@ function Panel() {
     <p className="status">{online ? '🟢' : '🔴'} {connected} conectados, {phrases.length} frases, estado: {{ waiting: 'en espera', active: 'votación abierta', finished: 'finalizada' }[ev.status]}</p>
     <p role="alert">{err}</p>
     {ev.status === 'active' && phrases[i] && <>
-      <PhraseCard p={phrases[i]} n={i + 1} total={phrases.length} />
+      <div className="stage"><PhraseCard p={phrases[i]} n={i + 1} total={phrases.length} />{live.floating}</div>
       <h2>{votes} votos en esta frase</h2>
       <div className="row">
         <button disabled={i === 0} onClick={() => set('active', i - 1)}><ChevronLeft /> Frase anterior</button>
