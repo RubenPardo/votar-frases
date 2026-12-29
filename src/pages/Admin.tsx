@@ -75,6 +75,7 @@ function Panel() {
     <h1>{ACTIVITY}</h1>
     <p className="status">{online ? '🟢' : '🔴'} {connected} conectados, {phrases.length} frases, estado: {{ waiting: 'en espera', active: 'votación abierta', finished: 'finalizada' }[ev.status]}</p>
     <p role="alert">{err}</p>
+    {ev.status !== 'waiting' && <button onClick={reset}>🔄 Empezar de nuevo (borra votos)</button>}
     {ev.status === 'active' && phrases[i] && <>
       <div className="stage"><PhraseCard p={phrases[i]} n={i + 1} total={phrases.length} />{live.floating}</div>
       <h2>{votes} votos en esta frase</h2>
@@ -85,7 +86,7 @@ function Panel() {
       <button onClick={() => confirm('¿Finalizar la actividad y mostrar el ranking?') && set('finished', i)}>Finalizar actividad</button>
     </>}
     {ev.status === 'waiting' && <button onClick={() => set('active', 0)}><Play /> Iniciar actividad</button>}
-    {ev.status === 'finished' && <><Results /><button onClick={reset}>Nueva actividad</button></>}
+    {ev.status === 'finished' && <Results />}
     <details className="card" open={ev.status === 'waiting'}><summary>Código QR de acceso</summary>
       <QRCodeCanvas id="qr" value={url} size={800} marginSize={4} style={{ width: '100%', maxWidth: 320, height: 'auto' }} />
       <p><a href={url}>{url}</a></p><button onClick={download}>Descargar QR</button>
