@@ -1,6 +1,22 @@
 [
- {"id":1,"text":"NASTY DE PLASTY.","image":"/images/imagental.jpeg","alt":null},
- {"id":2,"text":"Escucha y vota esta frase.","image":null,"alt":null,"audio":"/media/nominadoAudio1.mp3"},
- {"id":3,"text":"Mira el vÃdeo y vota.","image":null,"alt":null,"video":"/media/nominadoVideo1.mp4"},
- {"id":4,"text":"Mira la imagen y vota.","video":null,"alt":null,"image":"/images/nominadoFoto1.png"}
+    {"id":1,"text":"Pero si voy es por presión social, no porque quiera, porque, como he dicho, antes prefiero que me masquen el glande como un osito Haribo antes que pagar 100€ pa ir a esa gran mierda de Evento","image":"/images/foto1.png","alt":null},
+    {"id":2,"text":"NASTY DE PLASTY","image":"/images/foto2.png","alt":null},
+    {"id":3,"text":"","image":"/images/foto3.jpg","alt":null,"audio":"/media/nominadoAudio1.mp3"},
+    {"id":4,"text":"Per sort, anar al fnac y andurme un pc m'ix completament gratis","image":"/images/foto4.jpeg","alt":null},
+    {"id":5,"text":"","image":"/images/foto5.png","alt":null},
+    {"id":6,"text":"","image":null,"alt":null,"video":"/media/nominadoVideo1.mp4"},
+    {"id":7,"text":"Mi cuerpo se rebela si no es azúcar procesado","image":"/images/foto6.jpeg","alt":null},
+    {"id":8,"text":"Por qué maria quiere ir al tiroteo de semen?","image":"/images/foto7.png","alt":null},
+    {"id":9,"text":"","image":null,"alt":null,"video":"/media/nominadoVideo2.mp4"},
+    {"id":10,"text":"","image":"/images/foto8.jpg","alt":null,"audio":"/media/nominadoAudio2.mp3"},
+    {"id":11,"text":"","image":"/images/foto9.png","alt":null},
+    {"id":12,"text":"María es una ciénaga","image":"/images/foto10.jpeg","alt":null},
+    {"id":13,"text":"","image":"/images/foto11.png","alt":null,"audio":"/media/nominadoAudio3.mp3"},
+    {"id":14,"text":"Агa, ахәара ззым ааира ашьҭахь аԥхьа ашәҭар ауаҩы ахәҭак рҿы ахәаԥшҩи ауаа ахәаԥшҩи аҵаҩы ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа ахәаԥшҩы ашьҭахь ахәаԥшҩи ахәаԥшҩи аԥхьа","image":"/images/foto12.png","alt":null},
+    {"id":15,"text":"Es bastante loco que judíos estén soliviantando marrónidos negroides como si activaran un arma biológica","image":"/images/foto13.png","alt":null},
+    {"id":16,"text":"","image":"/images/foto14.jpeg","alt":null,"audio":"/media/nominadoAudio4.mp3"},
+    {"id":17,"text":"","image":"/images/foto15.png","alt":null},
+    {"id":18,"text":"conoce a una chorba que te saque la leche sama","image":"/images/foto16.png","alt":null},
+    {"id":19,"text":"- A ver cuantas minitas entran ahí 🫦 - Mas de las que saldran 😈","image":"/images/foto17.png","alt":null},
+    {"id":20,"text":"@todos","image":"/images/foto18.png","alt":null}
 ]
